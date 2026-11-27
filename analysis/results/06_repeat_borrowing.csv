@@ -1,0 +1,4 @@
+segment,borrowers,avg_lifetime_principal,pct_with_loan_30plus_now
+1 loan,290,23589.0,5.9
+2 loans,281,47002.0,9.6
+3+ loans,288,85625.0,12.5

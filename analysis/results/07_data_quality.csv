@@ -1,0 +1,7 @@
+check_name,issues
+Duplicate loan IDs,0
+Repayments with no matching loan,0
+Loans overpaid (paid > total due),0
+Repayments dated before disbursement,0
+Instalment above one-third of net salary,3
+Loans with no schedule,0

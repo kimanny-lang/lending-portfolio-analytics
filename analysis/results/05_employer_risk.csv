@@ -1,0 +1,11 @@
+employer_id,sector,payroll_risk,open_loans,outstanding,outstanding_30plus,par_30
+E033,Security services,high,9,459411.0,86135.0,18.7
+E036,Security services,high,12,246707.0,72356.0,29.3
+E019,NGO,medium,8,101299.0,68867.0,68.0
+E042,NGO,high,17,348759.0,63935.0,18.3
+E024,Hospitality,medium,9,164613.0,60969.0,37.0
+E041,Logistics,low,9,125991.0,36038.0,28.6
+E013,Manufacturing,medium,6,84675.0,35526.0,42.0
+E037,NGO,medium,6,38933.0,31038.0,79.7
+E014,NGO,low,10,113887.0,30554.0,26.8
+E044,Healthcare,low,16,244707.0,26021.0,10.6
