@@ -1,0 +1,46 @@
+employer_id,sector,headcount,onboarded_on,payroll_risk
+E001,Security services,388,2024-12-30,low
+E002,NGO,186,2025-09-15,low
+E003,Manufacturing,358,2025-10-11,low
+E004,Retail,275,2024-11-27,low
+E005,Retail,314,2025-11-19,medium
+E006,NGO,307,2024-09-18,low
+E007,Security services,89,2024-08-15,low
+E008,Manufacturing,155,2025-06-21,low
+E009,Logistics,194,2025-05-20,low
+E010,Security services,206,2024-06-06,medium
+E011,Tech,31,2025-10-04,low
+E012,Hospitality,225,2024-07-18,medium
+E013,Manufacturing,74,2025-09-15,medium
+E014,NGO,301,2024-03-06,low
+E015,Manufacturing,277,2025-09-09,medium
+E016,NGO,370,2025-09-02,low
+E017,Tech,301,2025-08-29,low
+E018,Logistics,156,2025-06-09,low
+E019,NGO,387,2025-01-25,medium
+E020,Retail,173,2025-07-07,low
+E021,Tech,140,2024-09-10,low
+E022,Healthcare,363,2025-08-29,low
+E023,Logistics,157,2025-03-24,low
+E024,Hospitality,44,2025-01-16,medium
+E025,NGO,195,2025-02-17,low
+E026,Manufacturing,321,2025-04-03,low
+E027,Retail,87,2024-03-27,low
+E028,NGO,193,2024-06-06,medium
+E029,Tech,65,2024-08-19,low
+E030,Retail,279,2024-05-20,low
+E031,Retail,198,2025-01-02,low
+E032,Logistics,142,2025-06-11,high
+E033,Security services,102,2025-06-02,high
+E034,Tech,232,2025-01-24,medium
+E035,Hospitality,272,2025-10-20,low
+E036,Security services,377,2025-03-31,high
+E037,NGO,183,2024-04-25,medium
+E038,NGO,76,2025-08-18,medium
+E039,Healthcare,335,2025-04-07,low
+E040,Manufacturing,257,2025-05-19,low
+E041,Logistics,284,2025-03-31,low
+E042,NGO,52,2025-03-23,high
+E043,Manufacturing,135,2024-05-03,low
+E044,Healthcare,310,2025-03-27,low
+E045,Security services,335,2025-09-08,low
